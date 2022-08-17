@@ -1,0 +1,29 @@
+## Creating a Search Provider
+To create a search provider, make a table with the required fields and register it using `GlobalSearchAPI:RegisterProvider` like so:
+```lua
+GlobalSearchAPI:RegisterProvider("AddonName_ProviderName", YourSearchProvider)
+```
+
+### Fields
+
+#### localizedName
+`localizedName` is required. This will be displayed in the options UI.
+
+#### optionsTable
+`optionsTable` is optional. This is an [AceConfig-3.0 options table](https://www.wowace.com/projects/ace3/pages/ace-config-3-0-options-tables) to display in the Provider Options section of the options UI.
+
+#### Get
+`Get` is required. This function should return an array of `SearchItem`. It will be called every time the search bar is opened, so if it's expensive to create this array, caching it is recommended.
+
+## SearchItem
+| Field | Required | Description |
+|------ | -------- | ----------- |
+| `name` | X | Name to display in the listing. |
+| `category` | X | This will be displayed along with the item. The category will not  be included in short text search, but it will be included in full text search. |
+| `texture` | X | Texture ID to use for the icon. |
+| `extraSearchText` | | This text won't be displayed anywhere, but it will be  included in the full text search. |
+| `action` | | Function to run when enter is pressed.  |
+| `macroText` | | Macro to run when enter is pressed. This should be used for  performing protected actions. |
+| `pickup` | | Function to pick up the item. For example, [PickupItem](https:// wowpedia.fandom.com/wiki/API_PickupItem). |
+| `tooltip` | | String to use as tooltip text, or a function to set the tooltip  text. If a function is used, the tooltip is passed as the first parameter. Only functions that set tooltip text will be available. See the entire list here: https://github.com/Oppzippy/GlobalSearch/blob/master/Internal/LimitedTooltip.lua |
+
