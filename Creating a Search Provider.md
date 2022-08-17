@@ -1,5 +1,5 @@
 ## Creating a Search Provider
-To create a search provider, make a table with the required fields and register it using `GlobalSearchAPI:RegisterProvider` like so:
+To create a search provider, make a table with the required fields and register it using `GlobalSearchAPI:RegisterProvider` like so. The provider can have any name, but `AddonName_ProviderName` is recommended to avoid name collisions.
 ```lua
 GlobalSearchAPI:RegisterProvider("AddonName_ProviderName", YourSearchProvider)
 ```
