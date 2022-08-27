@@ -19,11 +19,10 @@ GlobalSearchAPI:RegisterProvider("AddonName_ProviderName", YourSearchProvider)
 | Field | Required | Description |
 |------ | -------- | ----------- |
 | `name` | X | Name to display in the listing. |
-| `category` | X | This will be displayed along with the item. The category will not  be included in short text search, but it will be included in full text search. |
-| `texture` | X | Texture ID to use for the icon. |
+| `texture` | X | Texture ID or path to use for the icon. For more complicated cases, this can be a function and the [Texture](https://wowpedia.fandom.com/wiki/Widget_API#Texture) will be passed as the first argument. |
 | `extraSearchText` | | This text won't be displayed anywhere, but it will be  included in the full text search. |
-| `action` | | Function to run when enter is pressed.  |
-| `macroText` | | Macro to run when enter is pressed. This should be used for  performing protected actions. |
+| `action` | | Function to run when enter is pressed. Either `action` or `macroText` is required. |
+| `macroText` | | Macro to run when enter is pressed. This should be used for performing protected actions. Either `macroText` or `action` is required. |
 | `pickup` | | Function to pick up the item. For example, [PickupItem](https:// wowpedia.fandom.com/wiki/API_PickupItem). |
-| `tooltip` | | String to use as tooltip text, or a function to set the tooltip  text. If a function is used, the tooltip is passed as the first parameter. Only functions that set tooltip text will be available. See the entire list here: https://github.com/Oppzippy/GlobalSearch/blob/master/Internal/LimitedTooltip.lua |
+| `tooltip` | | String to use as tooltip text, or a function to set the tooltip text. If a function is used, the tooltip is passed as the first parameter. Only functions that set tooltip text will be available. See the entire list here: https://github.com/Oppzippy/GlobalSearch/blob/master/Internal/LimitedTooltip.lua |
 | `hyperlink` | | This will be put in the chat edit box when shift clicked. If not provided, the name will be used. |
