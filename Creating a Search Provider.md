@@ -7,7 +7,7 @@ GlobalSearchAPI:RegisterProvider("AddonName_ProviderName", YourSearchProvider)
 ### Fields
 
 #### localizedName
-`localizedName` is required. This will be displayed in the options UI.
+`localizedName` is required. This will be displayed in the options UI. It's not an error to have more than one provider with the same `localizedName` in case some languages use the same word for different providers, but please avoid duplicate `localizedName`s whenever possible.
 
 #### optionsTable
 `optionsTable` is optional. This is an [AceConfig-3.0 options table](https://www.wowace.com/projects/ace3/pages/ace-config-3-0-options-tables) to display in the Provider Options section of the options UI.
