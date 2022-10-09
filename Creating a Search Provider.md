@@ -6,8 +6,8 @@ GlobalSearchAPI:RegisterProvider("AddonName_ProviderName", YourSearchProvider)
 
 ### Fields
 
-#### localizedName
-`localizedName` is required. This will be displayed in the options UI. It's not an error to have more than one provider with the same `localizedName` in case some languages use the same word for different providers, but please avoid duplicate `localizedName`s whenever possible.
+#### name
+`name` is required. It should be localized if necessary. This will be displayed in the options UI. It's not an error to have more than one provider with the same `name` in case some languages use the same word for different providers, but please avoid duplicate `name`s whenever possible.
 
 ### description
 `description` is optional. If provided, this will be the tooltip for the entry in Enabled Search Providers. It should provide at least enough info so that the user can decide whether or not they want it enabled.
