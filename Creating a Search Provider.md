@@ -21,6 +21,7 @@ GlobalSearchAPI:RegisterProvider("AddonName_ProviderName", YourSearchProvider)
 ## SearchItem
 | Field | Required | Description |
 |------ | -------- | ----------- |
+| `id` | | `id` should be unique per search provider. If it is set, the `id` will be used to keep track of the item for recent items. Otherwise, it will not appear in recent items. |
 | `name` | X | Name to display in the listing. |
 | `texture` | X | Texture ID or path to use for the icon. For more complicated cases, this can be a function and the [Texture](https://wowpedia.fandom.com/wiki/Widget_API#Texture) will be passed as the first argument. |
 | `extraSearchText` | | This text won't be displayed anywhere, but it will be  included in the full text search. |
